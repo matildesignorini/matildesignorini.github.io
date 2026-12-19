@@ -26,7 +26,7 @@
 
   --font: "Archivo", "Helvetica Neue", Arial, sans-serif;
 
-  --measure: 44rem;     /* width of the main column */
+  --measure: 68rem;     /* width of the main column */
   color-scheme: dark;
 }
 
@@ -101,7 +101,7 @@ body::before {
 
 /* ========================= intro ========================= */
 .intro {
-  display: grid; grid-template-columns: 14rem minmax(0, 1fr); gap: 2.25rem; align-items: start;
+  display: grid; grid-template-columns: 16rem minmax(0, 1fr); gap: 3rem; align-items: start;
   padding-top: 3.5rem;
 }
 .portrait { margin: 0; position: relative; isolation: isolate; max-width: 100%; }
